@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.screentext'
+  compileSdk 34
+  defaultConfig { applicationId 'com.screentext'; minSdk 24; targetSdk 34; versionCode 1; versionName '1.0' }
+}
+dependencies { implementation 'cz.adaptech.tesseract4android:tesseract4android:4.7.0' }
